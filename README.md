@@ -76,7 +76,7 @@ package-theft-detector/
 
 ### 1. Clone the repository
 
-git clone https://github.com/navyaravuri/package-theft-detector.git
+git clone https://github.com/pavan-garlapati/package-theft-detector.git
 cd package-theft-detector
 
 ### 2. Create a Virtual Environment
